@@ -1,20 +1,30 @@
-# Biblioteca Digital - Back-end (API)
+# Adega Virtual API (Back-end)
 
-Repositório responsável pela lógica de negócio e persistência de dados da aplicação de biblioteca.
+Backend desenvolvido em Node.js e Express para fornecer os dados ao aplicativo Diário de Degustação. O projeto segue a arquitetura MVC (Models, Views/Routes, Controllers) e expõe rotas para criar, listar, atualizar e deletar registros de vinhos simulando um banco de dados em memória.
 
 ## Tecnologias Utilizadas
-* **Node.js**: Ambiente de execução.
-* **MongoDB**: Banco de dados NoSQL para persistência.
-* **Mongoose**: ORM para modelagem e CRUD.
+* Node.js
+* Express
+* Cors
 
-## Funcionalidades (CRUD)
-* **Create**: Registro de novos títulos.
-* **Read**: Listagem completa dos livros salvos.
-* **Update**: Edição de informações existentes.
-* **Delete**: Remoção de registros do banco de dados.
+## Rotas da API
+* `GET /vinhos`: Lista todos os vinhos cadastrados.
+* `POST /vinhos`: Cria um novo registro de vinho.
+* `PUT /vinhos/:id`: Atualiza os dados de um vinho específico.
+* `DELETE /vinhos/:id`: Remove um vinho do catálogo.
 
-## Instalação
-1. Clone o repositório.
-2. Execute `npm install` para instalar as dependências.
-3. Configure a string de conexão do MongoDB no arquivo `.env`.
-4. Inicie o servidor com `npm start`.
+## Como instalar e executar o projeto
+
+1. Clone este repositório:
+   `git clone `
+
+2. Acesse a pasta do projeto:
+   `cd Back-end`
+
+3. Instale as dependências:
+   `npm install`
+
+4. Inicie o servidor:
+   `node server.js`
+
+O servidor estará rodando localmente e escutando as requisições na porta 3000 (ou na porta definida nas variáveis de ambiente).
